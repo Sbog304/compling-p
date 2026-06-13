@@ -1,0 +1,6 @@
+{
+  "name": "CompliNG Secure Login",
+  "description": "An interactive high-fidelity institutional compliance manager dashboard and security portal prototype for CompliNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

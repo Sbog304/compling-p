@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@theme {
+  --color-mint-cream: #F4F8F5;
+  --color-forest-green: #1B3022;
+  --color-focal-camel: #BB8A52;
+  --color-on-surface: #191b23;
+  --color-on-surface-variant: #434654;
+  --color-outline-variant: #c3c6d6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f3fd;
+  --color-outline: #737685;
+  --color-primary: #003d9b;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", sans-serif;
+  --font-display: "IBM Plex Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--color-mint-cream);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+}
+
+.glass-background {
+  background-image: radial-gradient(circle at 2px 2px, rgba(27, 48, 34, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
